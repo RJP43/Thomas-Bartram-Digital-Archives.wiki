@@ -1,4 +1,8 @@
-Bartram frequently uses special characters and notations to indicate a variety of things. We have not determined exactly what each of these characters mean, as of yet, but we have decided to capture these characters in our XML. Below are images of the characters, our XML tag used to indicate the character(s) presence in the transcription, and an explanation of our understanding of the character's purpose and/or where the character is most frequently used.
+Bartram frequently used special characters and notations to indicate a variety of things. We have not determined exactly what each of these characters mean, as of yet, but we have decided to capture these characters in our XML. Below are images of the characters, our XML tag used to indicate the character(s) presence in the transcription, and an explanation of our understanding of the character's purpose and/or where the character is most frequently used.
+
+***
+
+
   
   
 ![afterName special character](https://github.com/RJP43/Thomas-Bartram-Digital-Archives/blob/master/specialCharacters/afterName.png)  
