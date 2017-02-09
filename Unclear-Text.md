@@ -7,8 +7,6 @@ Due to the age and nature of the text being transcribing, there are frequent ins
   
 **When making an attempt to guess what the text says the child `<supplied>` element must have an `@resp` attribute indicating the encoder's ID.**  
 
-***
-
 ## Unclear Text with Best Guess Supplied
 ````
 <item>
@@ -22,8 +20,6 @@ Due to the age and nature of the text being transcribing, there are frequent ins
 The above  code indicates the text was difficult to make out, but the encoder made an educated guess at the text. Notice that when making a guess at the underlying text the `<unclear>` element is opened up and the guess is inserted in a child `<supplied>` element with the encoder's ID in the `@resp` attribute.  
   
 `<unclear reason="illegible" unit="words" quantity="1"><supplied resp="#RF">Hides</supplied></unclear>`
-  
-***
   
 ## Text Crossed Out with Best Guess Supplied
 ````
@@ -39,8 +35,7 @@ In this instance, the text was crossed out but we were still able to make an edu
   
 `<unclear reason="strikethrough" unit="words" quantity="1"><supplied resp="#RF">No</supplied></unclear>`
 
-***
- ## Unclear Text with No Guess
+## Unclear Text with No Guess
 ````
 <head>
    <date when="1801-10">
