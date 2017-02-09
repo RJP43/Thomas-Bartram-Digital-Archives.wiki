@@ -19,7 +19,8 @@ Below is our basic superstructure of the typical account book page. Not all of t
           </div>
 </div>
 ````
-`@subtype` on `<div type="group">`  :arrow_right:  Most frequently pages on the right-side of the account book are credit and pages on the left-side are debit. For our purposes, we are only using the subtype attribute if the page has been verified as either a "credit" or "debit". We might add attribute values if we determine there are pages that are neither credit or debit pages.
+`@subtype` on `<div type="group">`  :arrow_right:  Most frequently pages on the right-side of the account book are credit and pages on the left-side are debit. For our purposes, we are only using the subtype attribute if the page has been verified as either a "credit" or "debit". We might add attribute values if we determine there are pages that are neither credit or debit pages.  
+
 `@subtype` on `<list type="entry">` :arrow_right:  Occasionally Bartram will summarize a group of entries with a couple of words or more frequently with a sum of the costs/prices listed down the right side of the page; therefore, we have created this subtype to hold such list items.
 
 **NOTE:** A new `<div type="group">` is started for each "grouping" heading (as in any heading that spans the entire page). A new list is started for each "margin" heading. Also, not every list has a heading in the margin because some lists start immediately after the main "group" heading.
