@@ -34,8 +34,17 @@ The above line items provide examples of how some of the special characters fall
 
 ***
 ````
-<item><persName ref="#CaptAllen">Capt allen</persName> <g ref="#longHyphen" n="3"/> 5 1/4 paid</item>
-<item><persName ref="#DavidBradley">David Bradley</persName> <g ref="#longHyphen" n="2"/> 19 paid</item>
-<item><persName ref="#BradleyBulkley">Bradley Bulkley</persName> <g ref="#longHyphen" n="1"/> 18 paid</item>
+<item>
+   <persName ref="#CaptAllen">Capt allen</persName> 
+   <g ref="#longHyphen" n="3"/> 5 1/4 paid
+</item>
+<item>
+   <persName ref="#DavidBradley">David Bradley</persName> 
+   <g ref="#longHyphen" n="2"/> 19 paid
+</item>
+<item>
+   <persName ref="#BradleyBulkley">Bradley Bulkley</persName> 
+   <g ref="#longHyphen" n="1"/> 18 paid
+</item>
 ````
 For lines that we have yet to determine a clear meaning behind we are transcribing the text and marking up the portions of the text that are clearly indications of something identifiable (i.e. people's names).
