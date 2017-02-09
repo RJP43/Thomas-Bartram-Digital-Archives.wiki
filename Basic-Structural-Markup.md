@@ -6,7 +6,7 @@ Below is our basic superstructure of the typical account book page. Not all of t
          <div type="group">
                     <head>Main heading spanning across page indicating the person/place/reason for
                         the group of logged items (i.e. Account of Materials for Building). A new
-                        div @type="group" is started for each "grouping" heading. </head>
+                        div @type="group" is started for each "grouping" heading</head>
                     <list type="entry">
                         <head>Heading (usually a date) that appears in the page's left margin
                             associated with a group of line entries (i.e. <date when="1801-04-10"
