@@ -47,4 +47,4 @@ The above line items provide examples of how some of the special characters fall
    <g ref="#longHyphen" n="1"/> 18 paid
 </item>
 ````
-For lines that we have yet to determine a clear meaning behind we are transcribing the text and marking up the portions of the text that are clearly indications of something identifiable (i.e. people's names).
+For lines that we have yet to determine a clear meaning behind we are transcribing the text and marking up the portions of the text that are indications of something identifiable (i.e. people's names).
