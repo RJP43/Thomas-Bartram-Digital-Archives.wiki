@@ -1,11 +1,12 @@
 Due to the age and nature of the text being transcribing, there are frequent instances where we are uncertain of what the text says. Below are several examples of how we markup unclear text. For each example, we provide how the markup looks in relation to the rest of the line's text, an explanation of the markup, and the snippet of unclear markup by itself.
 
-**Every `<unclear>` element must have one `@reason` attribute, one `@unit` attribute, and one `@quantity` attribute.**
-Possible Attributes for `@reason` :arrow_right: "strikethrough" or "illegible"  
-Possible Attributes for `@unit` :arrow_right: "chars" (for characters) or "words"  
+**Every `<unclear>` element must have one `@reason` attribute, one `@unit` attribute, and one `@quantity` attribute.**  
+> Possible Attributes for `@reason` :arrow_right: "strikethrough" or "illegible"    
+> Possible Attributes for `@unit` :arrow_right: "chars" (for characters) or "words"  
 **If making an attempt to guess what the text says the child `<supplied>` element must have an `@resp` attribute indicating the encoder's ID.**  
 
 ***
+
 ## Unclear Text with Best Guess Supplied
 ````
 <item>
@@ -19,6 +20,8 @@ Possible Attributes for `@unit` :arrow_right: "chars" (for characters) or "words
 The above  code indicates the text was difficult to make out, but the encoder made an educated guess at the text. Notice that when making a guess at the underlying text the `<unclear>` element is opened up and the guess is inserted in a child `<supplied>` element with the encoder's ID in the `@resp` attribute.  
   
 `<unclear reason="illegible" unit="words" quantity="1"><supplied resp="#RF">Hides</supplied></unclear>`
+  
+***
   
 ## Text Crossed Out with Best Guess Supplied
 ````
