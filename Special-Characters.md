@@ -12,5 +12,13 @@ Bartram frequently uses special characters and notations to indicate a variety o
   
 ![ditto special character](https://github.com/RJP43/Thomas-Bartram-Digital-Archives/blob/master/specialCharacters/ditto.png)  
 `<g ref="#ditto"/>`  :arrow_right: Used to indicate "same as above" (ditto). **Note:** When we see this symbol, we add some additional markup to indicate the text "from above" that is meant to be repeated by the symbol. For example:  
-`<g ref="#ditto"/><add resp="#RF">Shop</add>` _(the resp attribute points to the id of the encoder)_
+`<g ref="#ditto"/><add resp="#RF">Shop</add>` _(the resp attribute points to the id of the encoder)_  
+  
+  
+![longHyphen special character](https://github.com/RJP43/Thomas-Bartram-Digital-Archives/blob/master/specialCharacters/longHyphen.png)  
+`<g ref="#longHyphen"/>`  :arrow_right: Seen frequently at the end of a list item (series of hyphens) used in manuscript to indicate a connection between item and price/cost. **Note:** We have decided to include the number of hyphens in an n attribute so when we transform this document into presentational markup (HTML) we can replicate the manuscript to the best of our ability. For example:  
+`<g ref="#longHyphen" n="3"/>`  
+  
+  
+
 
