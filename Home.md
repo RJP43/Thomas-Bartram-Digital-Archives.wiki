@@ -4,6 +4,6 @@ This repo. hosts the transcription, encoding, and presentation efforts of digiti
 
 ***
 
-Following is an illustration comparing a portion of one manuscript page and the corresponding section of our transcription and encoding:
+Following is an illustration comparing a portion of a manuscript page and the corresponding section of our transcription and encoding of that same page:
 
 ![XML and Manuscript Match-up](https://raw.githubusercontent.com/RJP43/Thomas-Bartram-Digital-Archives/master/sandbox/XML_Manuscript-Matchup.png)
