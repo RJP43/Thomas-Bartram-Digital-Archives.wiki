@@ -1,9 +1,11 @@
 Due to the age and nature of the text being transcribing, there are frequent instances where we are uncertain of what the text says. Below are several examples of how we markup unclear text. For each example, we provide how the markup looks in relation to the rest of the line's text, an explanation of the markup, and the snippet of unclear markup by itself.
 
-**Every `<unclear>` element must have one `@reason` attribute, one `@unit` attribute, and one `@quantity` attribute.**  
+**Every `<unclear>` element must have one `@reason` attribute, one `@unit` attribute, and one `@quantity` attribute.** 
+   
 > Possible Attributes for `@reason` :arrow_right: "strikethrough" or "illegible"    
 > Possible Attributes for `@unit` :arrow_right: "chars" (for characters) or "words"  
-**If making an attempt to guess what the text says the child `<supplied>` element must have an `@resp` attribute indicating the encoder's ID.**  
+  
+**When making an attempt to guess what the text says the child `<supplied>` element must have an `@resp` attribute indicating the encoder's ID.**  
 
 ***
 
@@ -35,8 +37,19 @@ The above  code indicates the text was difficult to make out, but the encoder ma
 ````
 In this instance, the text was crossed out but we were still able to make an educated guess at the underlying word. Notice that when making a guess at the underlying text the `<unclear>` element is opened up and the guess is inserted in a child `<supplied>` element with the encoder's ID in the `@resp` attribute.  
   
-`<unclear reason="strikethrough" unit="words" quantity="1"><supplied resp="#RF">No></supplied></unclear>`
+`<unclear reason="strikethrough" unit="words" quantity="1"><supplied resp="#RF">No</supplied></unclear>`
 
 ***
  ## Unclear Text with No Guess
 ````
+<head>
+   <date when="1801-10">
+       <unclear quantity="1" unit="chars" reason="illegible"/> October 1801
+   </date>
+   <persName ref="#NathanielBurr">Nathaniel Burr</persName>
+   <g ref="#afterName"/>
+</head>
+````
+When the text is illegible and there is no best guess provided the `<unclear>` element is self-closing.  
+  
+`<unclear quantity="1" unit="chars" reason="illegible"/>`
