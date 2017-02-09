@@ -2,7 +2,7 @@ Below is our basic superstructure of the typical account book page. Not all of t
 
 ***
 ````
-<div type="page" facs="IMAGE FILENAME">
+<div type="page" facs="IMAGE FILENAME (i.e. Bartram-Thomas_Vol-001_1801-1819_003.jpg)">
          <div type="group">
                     <head>Main heading spanning across page indicating the person/place/reason for
                         the group of logged items (i.e. Account of Materials for Building). A new
@@ -16,6 +16,6 @@ Below is our basic superstructure of the typical account book page. Not all of t
                             described above) is put into an item element. PLEASE SEE OTHER CODEBOOK
                             RULES FOR ENCODING OF INTERIOR LINE ITEMS!</item>
                     </list>
-         </div>
+          </div>
 </div>
 ````
