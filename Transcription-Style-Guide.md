@@ -36,7 +36,7 @@ Transcriber notes are very important. Think of these notes as breadcrumbs for th
   
 ## Unclear Text and Idiosyncratic Spelling  
   
-For text that you are unsure of and do not have a suggestion please indicate for each unsure word `[?]`. If the text is unclear and you wish to provide a suggestion indicate the word is unclear and your suggestion with `[?dog]`. When you have more than one possible suggestion include both suggestions in a single square bracket like this `[?dog, dig]. Please put the suggestion you are most confident of as the first item in the square brackets.   
+For text that you are unsure of and do not have a suggestion please indicate for each unsure word `[?]`. If the text is unclear and you wish to provide a suggestion indicate the word is unclear and your suggestion with `[?dog]`. When you have more than one possible suggestion include both suggestions in a single square bracket like this `[?dog, dig]. Please put the suggestion you are most confident of as the first item in the square brackets. If a text is unclear because it is crossed out indicate the text is crossed out by surrounding suggestion with `[strikethrough]`. For example, `[strikethrough][?iron][strikethrough]` OR `[strikethrough][?][strikethrough]`.
   
 For instances where Bartram's text is misspelled or not the modern-day spelling please include the word and then the "correct" spelling in square brackets. For example, `shew [shoe]` or `bookes [books]`. We intend to keep Bartram's spelling in the manuscript-transcription view of the site; however, it is necessary for analysis purposes that we have consistent spelling across services, commodities, people's names, and place names.   
   
@@ -55,4 +55,7 @@ When indicating currency that appears on the far right of the manuscript page (t
 ````[Insert manuscript image here]````  
 Please provide a value for all 3 columns. If the column is blank indicate `[0]` so the encoder knows there is not a literal `0` in that column. Only write a `0` without brackets if there is an actual 0 in the column. Do not separate values with decimal points; only separate with whitespace. If there is a literal `£` before the currency please include it in the transcription; however, do not include a `£` to indicate currency. The encoder is aware the values in the far right columns are currency and we want to keep true to Bartram's notation.  
   
-When Bartram indicates currency within a line item and a `$` or `£` are present be sure to include those mimicking Bartram's notation.   
+Use `[total]` around currency that appears to be Bartram's totaling of the columns: `[total] 37 1 16 [total]'  
+````[Insert manuscript image here]````  
+  
+When Bartram indicates currency within a line item and a `$` or `£` are present be sure to include those mimicking Bartram's notation. 
