@@ -27,7 +27,7 @@ Notice in the image above there is a date, a listed service, and a cost. All of 
 February 3 1806 To mend Dung fork & Make over Lead -- 0 2 0
 ````
   
-Do not enter multiple blank lines even if they appear on the manuscript; however, indicate with a single blank line when there is a clear separation between portions of the text. See examples below:  
+Do not enter multiple blank lines even if they appear on the manuscript; however, indicate with a single blank line when there is a clear separation between portions of the text.  
   
 ![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png)  
     
