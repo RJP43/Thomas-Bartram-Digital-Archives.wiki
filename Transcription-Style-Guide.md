@@ -18,8 +18,7 @@ Transcription Goes Here!
 ````
   
 For each line of text appearing on the manuscript create a new line in the transcription. So if there is just a date on a line in the manuscript there should be just a date on the line in the transcription. If multiple things appear on one line in the manuscript do not separate them, keep everything on the same line in the transcript.  
-
-````[Insert manuscript image here]````  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/singleLine_TranscriptionExample.png)   
   
 Notice in the image above there is a date, a listed service, and a cost. All of these would go on a single line in the transcription.  
 ````
@@ -27,7 +26,7 @@ Notice in the image above there is a date, a listed service, and a cost. All of 
 ````
   
 Do not enter multiple blank lines even if they appear on the manuscript; however, indicate with a single blank line when there is a clear separation between portions of the text. See examples below:  
-````[Insert manuscript image here showing multiple blank lines separating sections of text]````
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png)  
     
 Transcriber notes are very important. Think of these notes as breadcrumbs for the encoder. Provide detail on your reasoning for suggesting unclear text or giving insight on certain people/places. All notes need to have your editor initials as well as the date the note was provided.   
 ````
@@ -52,10 +51,11 @@ When a hyphen appears anywhere in the manuscript (whether a long hyphen or regul
 ## Currency Notation  
   
 When indicating currency that appears on the far right of the manuscript page (the three columns)  
-````[Insert manuscript image here]````  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/currency_TranscriptionExample.png)  
+  
 Please provide a value for all 3 columns. If the column is blank indicate `[0]` so the encoder knows there is not a literal `0` in that column. Only write a `0` without brackets if there is an actual 0 in the column. Do not separate values with decimal points; only separate with whitespace. If there is a literal `£` before the currency please include it in the transcription; however, do not include a `£` to indicate currency. The encoder is aware the values in the far right columns are currency and we want to keep true to Bartram's notation.  
   
 Use `[total]` around currency that appears to be Bartram's totaling of the columns: `[total] 37 1 16 [total]'  
-````[Insert manuscript image here]````  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/total_TranscriptionExample.png)  
   
 When Bartram indicates currency within a line item and a `$` or `£` are present be sure to include those mimicking Bartram's notation. 
