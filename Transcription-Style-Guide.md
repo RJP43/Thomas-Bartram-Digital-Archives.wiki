@@ -1,6 +1,6 @@
 ## Getting Started 
   
-At the beginning of the transcription please include your name (as you wish to appear in our project documentation), your editor initials, the filename of the manuscript image, the main headings covered in the transcription (typically a person's name or the word "Credit"), followed by whether the manuscript is a left-side or right-side page. If you cannot determine which side of the book the manuscript sits then write unknown. 
+At the beginning of the transcription please include your name (as you wish to appear in our project documentation), your editor initials, the filename of the manuscript image, the main headings covered in the transcription (typically a person's name or the word "Credit"), followed by whether the manuscript appears on the left-side or the right-side of the log book. If you cannot determine which side of the book the manuscript sits then write unknown. 
   
 ````
 Rebecca Parker #RP
