@@ -1,4 +1,4 @@
-## How to start  
+## Getting Started 
   
 At the beginning of the transcription please include your full name and your editor initials followed by the filename of the manuscript image.   
   
