@@ -17,9 +17,20 @@ Due to the age and nature of the text being transcribing, there are frequent ins
    <measure type="currency" unit="£sd" quantity="000000">0</measure>
 </item>
 ````
-The above  code indicates the text was difficult to make out, but the encoder made an educated guess at the text. Notice that when making a guess at the underlying text the `<unclear>` element is opened up and the guess is inserted in a child `<supplied>` element with the encoder's ID in the `@resp` attribute.  
+The above code indicates the text was difficult to make out, but the encoder made an educated guess at the text. Notice that when making a guess at the underlying text the `<unclear>` element is opened up and the guess is inserted in a child `<supplied>` element with the encoder's ID in the `@resp` attribute.  
   
 `<unclear reason="illegible" unit="words" quantity="1"><supplied resp="#RF">Hides</supplied></unclear>`
+
+## Unclear Text with More Than One Suggestion  
+````
+<choice>
+      <unclear reason="illegible" unit="words" quantity="1">
+          <supplied cert="low" resp="#SG" n="1">shil</supplied>
+          <supplied cert="medium" resp="#SG #RP" n="2">shot</supplied>
+      </unclear>
+</choice>
+````
+Use this markup to indicate when there are more than one suggestion for the portion of unclear text. Notice there are now two `<supplied>` elements with in the `<unclear>`. The `@n` indicates the order of transcription, with 1 being the first transcribed suggestions and so forth. The '@cert' indicates the certainty of the suggestion. with high being most sure and low being least sure. The `<supplied>` with the highest `@cert` should have more than one editor's initials in the `@resp` attribute to indicate the certainty has been proofed by more than one person.  
   
 ## Text Crossed Out with Best Guess Supplied
 ````
