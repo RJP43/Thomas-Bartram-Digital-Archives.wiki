@@ -60,7 +60,7 @@ When indicating currency that appears on the far right of the manuscript page (t
   
 Please provide a value for all 3 columns. If the column is blank indicate `[0]` so the encoder knows there is not a literal `0` in that column. Only write a `0` without brackets if there is an actual 0 in the column. Do not separate values with decimal points; only separate with whitespace. If there is a literal `£` before the currency please include it in the transcription; however, do not include a `£` to indicate currency. The encoder is aware the values in the far right columns are currency and we want to keep true to Bartram's notation.  
   
-Use `[total]` around currency that appears to be Bartram's totaling of the columns: `[total] 37 1 16 [total]`   
+Use `[total]` around currency that appears to be Bartram's totaling of the columns: `[total] 37 1 6 [total]`   
   
 ![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/total_TranscriptionExample.png)  
   
