@@ -28,7 +28,9 @@ Notice in the image above there is a date, a listed service, and a cost. All of 
 ````
 February 3 1806 To mend Dung fork & Make over Lead -- 0 2 0
 ````  
-    
+ 
+## Editor Notes  
+     
 Transcriber notes are very important. Think of these notes as breadcrumbs for the encoder. Provide detail on your reasoning for suggesting unclear text or giving insight on certain people/places. Comments should also be used when a transcriber is uncertain of how to transcribe something in the manuscript. All notes need to have your editor initials as well as the date the note was provided (in ISO standard format). All transcriber notes should look like the following: 
   
 ````
