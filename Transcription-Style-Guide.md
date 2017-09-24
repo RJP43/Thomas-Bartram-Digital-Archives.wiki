@@ -59,8 +59,10 @@ Bartram frequently separated sections with long horizontal lines across entire p
   
 ![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png)  
   
-Indicate the presence of abundant white space and a separation line like this: `[horizontal line spans page separating first Burr section and Jennings section]` - Detail in the square brackets what sections (if applicable) that are being separated with the line. If the line doesn't separate sections simply indicate: `[horizontal line spans page]`. Do not use this notation for the long series of hyphens described above even if Bartram's notation is sloppy and the hyphens look like a single horizontal line between the service/commodity and the price/cost. 
-
+Indicate the presence of abundant white space and a separating line like this: `[horizontal line spans page separating first Burr section and Jennings section]` - Detail in the square brackets what sections (if applicable) that are being separated with the line. If the line doesn't separate sections simply indicate: `[horizontal line spans page]`. Do not use this notation for the long series of hyphens described above even if Bartram's notation is sloppy and the hyphens look like a single horizontal line between the service/commodity and the price/cost.  
+   
+If a section is divided just by white space and no horizontal line just leave a single blank line in the transcription before transcribing the next section. Leave a comment to further clarify any other forms of section separation.   
+  
 If text is underlined, indicate the portion of underlined text like this: `[underline]Text that is underlined.[underline]`. _Note: There is a separate guideline listed below for instances where the currency is underlined because the next line provides a totaling of the currency columns._  
     
 ## Currency Notation  
