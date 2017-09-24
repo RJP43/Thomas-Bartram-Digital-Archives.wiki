@@ -36,7 +36,7 @@ Transcriber notes are very important. Think of these notes as breadcrumbs for th
 ````
 [! #RP:2017-09-17: Here is my note.]
 ````
-_Note: The spacing in a transcriber's notes does not need to be exactly as seen in the example above; however, we ask that each transcriber stays consistent with their own spacing within the same transcription. The spacing seen in the above example is for clarity with a single space separating each of the components of a transcriber note. Here is a breakdown of our suggested formatting for further clarity: open square bracket exclamation point a single space hashtag editor initials colon ISO formatted date colon single space editor note in complete sentences closing square bracket. _
+_Note: The spacing in a transcriber's notes does not need to be exactly as seen in the example above; however, we ask that each transcriber stays consistent with their own spacing within the same transcription. The spacing seen in the above example is for clarity with a single space separating each of the components of a transcriber note. Here is a breakdown of our suggested formatting for further clarity: open square bracket exclamation point a single space hashtag editor initials colon ISO formatted date colon single space editor note in complete sentences closing square bracket._  
   
 ## Unclear Text and Idiosyncratic Spelling  
   
