@@ -27,24 +27,20 @@ Notice in the image above there is a date, a listed service, and a cost. All of 
   
 ````
 February 3 1806 To mend Dung fork & Make over Lead -- 0 2 0
-````
-  
-Do not enter multiple blank lines even if they appear on the manuscript; however, indicate with a single blank line when there is a clear separation between portions of the text.  
-  
-![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png)  
+````  
     
 Transcriber notes are very important. Think of these notes as breadcrumbs for the encoder. Provide detail on your reasoning for suggesting unclear text or giving insight on certain people/places. Comments should also be used when a transcriber is uncertain of how to transcribe something in the manuscript. All notes need to have your editor initials as well as the date the note was provided (in ISO standard format). All transcriber notes should look like the following: 
   
 ````
 [! #RP:2017-09-17: Here is my note.]
 ````
-_ Note: The spacing in a transcriber's notes does not need to be exactly as seen in the example above; however, we ask that each transcriber stays consistent with their own spacing within the same transcription. The spacing seen in the above example is for clarity with a single space separating each of the components of a transcriber note. Here is a breakdown of our suggested formatting for further clarity: open square bracket exclamation point a single space hashtag editor initials colon ISO formatted date colon single space editor note in complete sentences closing square bracket  _  
+_Note: The spacing in a transcriber's notes does not need to be exactly as seen in the example above; however, we ask that each transcriber stays consistent with their own spacing within the same transcription. The spacing seen in the above example is for clarity with a single space separating each of the components of a transcriber note. Here is a breakdown of our suggested formatting for further clarity: open square bracket exclamation point a single space hashtag editor initials colon ISO formatted date colon single space editor note in complete sentences closing square bracket. _
   
 ## Unclear Text and Idiosyncratic Spelling  
   
 For text that you are unsure of and do not have a suggestion please indicate for each unsure word `[?]`. If the text is unclear and you wish to provide a suggestion indicate the word is unclear and your suggestion with `[?dog]`. When you have more than one possible suggestion include both suggestions in a single square bracket like this `[?dog, dig]`. Please put the suggestion you are most confident of as the first item in the square brackets.  
   
-If a text is unclear because it is crossed out indicate the text is crossed out by surrounding suggestion with `[strikethrough]`. For example, `[strikethrough][?][strikethrough]`. If the text is still legible under the strikethrough indicate like this: `[strikethrough][iron][strikethrough]`. In some instances, an editor might be able to read some of the text under the strikethrough while other parts are unclear, this should be represented like this: `[strikethrough][my iron][?][steel][strikethrough]` - In this example, the transcriber notes there are 4 words under the strikethrough; however, the transcriber can only make out my iron an illegible word steel. Indicate a `[?]` for each illegible word. If there is any uncertainty in the words being suggested please leave a detailed comment.  
+If a text is unclear because it is crossed out indicate the text is crossed out by surrounding unclear indication (`[?]`) with `[strikethrough]`. For example, `[strikethrough][?][strikethrough]`. If the text is still legible under the strikethrough indicate your suggested text like this: `[strikethrough][iron][strikethrough]`. In some instances, an editor might be able to read some of the text under the strikethrough while other parts are unclear, this should be represented like this: `[strikethrough][my iron][?][steel][strikethrough]` - In this example, the transcriber notes there are 4 words under the strikethrough; however, the transcriber can only make out: my iron [an illegible word] steel. Indicate a `[?]` for each illegible word. If there is any uncertainty in the words being suggested please leave a detailed comment and place a `?` before the word that is uncertain.  
   
 For instances where Bartram's text is misspelled or not the modern-day spelling please include the word and then the "correct" spelling in square brackets. For example, `shew [shoe]` or `bookes [books]`. We intend to keep Bartram's spelling in the manuscript-transcription view of the site; however, it is necessary for analysis purposes that we have consistent spelling across services, commodities, people's names, and place names.   
   
@@ -57,9 +53,13 @@ Surround place names with `[place]`: `[place] Mill River [place]`
   
 When a hyphen appears anywhere in the manuscript (whether a long hyphen or regular one) use the regular hyphen: `-`. Include as many hyphens as you see no matter where in the manuscript. Therefore, a word has a hyphen in it then include it OR there are 8 hyphens between the service/commodity and the price/cost include 8 hyphen characters. In the encoding, we have special notation for the hyphens that appear between service/commodity and the price/cost that relies on a count of the hyphens present so it is important that the transcriber captures all of the hyphens.  
   
-Bartram frequently separated sections with long horizontal lines across entire pages. Indicate the presence of a line like this: `[horizontal line spans page separating first Burr section and Jennings section]` - Detail in the square brackets what sections (if applicable) that are being separated with the line. If the line doesn't separate sections simply indicate: `[horizontal line spans page]`. Do not use this notation for the long series of hyphens described above even if Bartram's notation is sloppy and the hyphens look like a single horizontal line between the service/commodity and the price/cost. 
+Bartram frequently separated sections with long horizontal lines across entire pages.  
+  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png)  
+  
+Indicate the presence of abundant white space and a separation line like this: `[horizontal line spans page separating first Burr section and Jennings section]` - Detail in the square brackets what sections (if applicable) that are being separated with the line. If the line doesn't separate sections simply indicate: `[horizontal line spans page]`. Do not use this notation for the long series of hyphens described above even if Bartram's notation is sloppy and the hyphens look like a single horizontal line between the service/commodity and the price/cost. 
 
-If text is underlined, indicate the portion of underlined text like this: `[underline]Text that is underlined.[underline]`. _Note: There is a separate guideline listed below for instance where currency is underlined because the next line provides a totaling of the currency columns._   
+If text is underlined, indicate the portion of underlined text like this: `[underline]Text that is underlined.[underline]`. _Note: There is a separate guideline listed below for instances where the currency is underlined because the next line provides a totaling of the currency columns._  
     
 ## Currency Notation  
   
