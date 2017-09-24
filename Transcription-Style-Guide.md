@@ -33,7 +33,7 @@ Do not enter multiple blank lines even if they appear on the manuscript; however
   
 ![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png)  
     
-Transcriber notes are very important. Think of these notes as breadcrumbs for the encoder. Provide detail on your reasoning for suggesting unclear text or giving insight on certain people/places. All notes need to have your editor initials as well as the date the note was provided.   
+Transcriber notes are very important. Think of these notes as breadcrumbs for the encoder. Provide detail on your reasoning for suggesting unclear text or giving insight on certain people/places. Comments should also be used when a transcriber is uncertain of how to transcribe something in the manuscript. All notes need to have your editor initials as well as the date the note was provided (in ISO standard format). All transcriber notes should look like the following: 
   
 ````
 [! #RP:2017-09-17: Here is my note.]
