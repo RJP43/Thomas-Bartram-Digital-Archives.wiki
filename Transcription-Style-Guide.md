@@ -1,3 +1,5 @@
+_**The portions of monospaced font, in the following style guide, are intended to be copied and pasted into the transcription being completed so as to reserve the correct amount of whitespace and specified formatting. The digital display of this font may cause a reader to think there is additional whitespace that is not present when the text is literally copied. Thank you!**_
+  
 ## Getting Started 
   
 At the beginning of the transcription please include your name (as you wish to appear in our project documentation), your editor initials, the filename of the manuscript image, the main headings covered in the transcription (typically a person's name or the word "Credit"), followed by whether the manuscript appears on the left-side or the right-side of the log book. If you cannot determine which side of the book the manuscript sits then write unknown. 
